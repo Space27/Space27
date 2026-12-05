@@ -15,13 +15,23 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Generate top languages card
+      - name: Generate top languages card (dark)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6
-          path: profile/top-langs.svg
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&locale=ru&hide_title=true&hide=html,css,pug,less,scss&disable_animations=true&theme=dark_github
+          path: profile/top-langs-dark.svg
           token: ${{ secrets.STATS_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate top languages card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&locale=ru&hide_title=true&hide=html,css,pug,less,scss&disable_animations=true&theme=light_github
+          path: profile/top-langs-light.svg
+          token: ${{ secrets.STATS_TOKEN }}
+          fail_on_error: true
 
       - name: Commit cards
         run: |

@@ -42,7 +42,7 @@
 - **Инфраструктура и тесты:** multi-stage Docker-образы (layered JAR, `nonroot`, GHCR), GitHub Actions CI,
   **Testcontainers**, WireMock, JUnit 5, Checkstyle.
 
-### [Java Projects (`JavaBackendAutumn`)](https://github.com/Space27/JavaBackendAutumn)
+### [Java Проекты (`JavaBackendAutumn`)](https://github.com/Space27/JavaBackendAutumn)
 
 Коллекция личных проектов и системных модулей на **Java 21** с акцентом на многопоточность, производительность и
 устройство JVM.
@@ -50,15 +50,14 @@
 - **Проекты:** многопоточный рендерер фрактального пламени (`ExecutorService`, 16 нелинейных вариаций), CLI-анализатор
   Nginx-логов (`Picocli`, `HttpClient`, Stream API) и **JMH-бенчмарк** (`Direct` vs `LambdaMetafactory` vs
   `MethodHandles` vs `Reflection`).
-- **Системные модули:** собственный `FixedThreadPool`, потокобезопасная in-memory БД на `ReadWriteLock`, параллельные
+- **Мини-приложения:** собственный `FixedThreadPool`, потокобезопасная in-memory БД на `ReadWriteLock`, параллельные
   алгоритмы на `ForkJoinPool`, многопоточный TCP-сервер, кеширующий Dynamic Proxy и runtime-генерация байткода
   (**ByteBuddy + ASM**).
 
 ### [Сигналоскоп (`Conquerors-of-the-Wild-osmos/signalscope`)](https://github.com/Conquerors-of-the-Wild-osmos/signalscope)
 
-Хакатонный командный мод на **Java 21** для **Minecraft 1.21.1 · Fabric** по мотивам *Outer Wilds*: рация, пеленгация
-игроков и маяков по сигналу, удалённое управление редстоуном
-([Releases](https://github.com/Conquerors-of-the-Wild-osmos/signalscope/releases/latest)).
+Хакатонный командный мод на **Java 21** для **Minecraft 1.21.1 · Fabric** по мотивам *Outer Wilds*: рация, обнаружение
+игроков и маяков по сигналу, удалённое управление редстоуном.
 
 - **Мой вклад:** оптимизация сетевых пакетов, механика блокировщика сигнала и PTT-активации рации, настройка CI/CD и
   Docker Compose стенда.
@@ -71,11 +70,11 @@
 | **[Анализатор дипломов](https://github.com/moevm/nosql1h25-reports)**                | **Team Lead & Reviewer** (проект МОЭВМ): сервис анализа `.docx`-дипломов на графовой БД (парсинг, метрики, импорт/экспорт)                                           | Python, Neo4j, Docker                                       | [Код](https://github.com/moevm/nosql1h25-reports)                                                                                   |
 | **[Web & Node.js Projects](https://github.com/Space27/frontend-Node.js-experience)** | Fullstack-симулятор биржи акций, соцсеть с HTTPS-сервером и 2D Canvas-игры                                                                                           | NestJS, Express, React, Vue, Angular, Socket.IO, TypeScript | [Код](https://github.com/Space27/frontend-Node.js-experience) · [Live Demo](https://space27.github.io/frontend-Node.js-experience/) |
 
-*Сейчас в разработке:* командный киберполигон [API Security Lab](https://github.com/Valentin92257/api-security-lab) на
-**Java 25** и **Spring Boot 4**.
-
 ---
 
 ## Топ языков
 
-![Топ Языков](./profile/top-langs.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
+  <img alt="Топ языков" src="./profile/top-langs-light.svg" />
+</picture>
