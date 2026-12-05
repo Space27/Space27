@@ -7,7 +7,8 @@
 
 Магистрант **ИТМО** (*ИПКН × VK Education – «Распределённые веб-сервисы»*), выпускник **СПбГЭТУ «ЛЭТИ»**
 (кафедра [МОЭВМ](https://github.com/moevm), *«Программная инженерия»*, средний балл 5.0, диплом II степени конкурса
-лучших ВКР по теме распределённого контроля лимитов подключений к БД). Ценю чистые, гибкие и поддерживаемые решения.
+лучших ВКР по теме распределённого контроля лимитов подключений к БД). Ценю чистые, гибкие и поддерживаемые решения.  
+☕А ещё люблю инструментальный метал, вкусный кофе и кулинарию.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-daniil--lokosov-0A66C2?style=flat)](https://www.linkedin.com/in/daniil-lokosov/)
 [![Email](https://img.shields.io/badge/Email-lokosov.danil%40yandex.ru-4A5568?style=flat)](mailto:lokosov.danil@yandex.ru)
@@ -67,7 +68,7 @@
 | Проект                                                                               | Роль и суть                                                                                                                                                          | Стек                                                        | Ссылки                                                                                                                              |
 |--------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
 | **[Code Plagiarism Analysis](https://github.com/moevm/mse1h2025-cache)**             | **Team Lead & Reviewer** (проект МОЭВМ -> open-source [OSLL/code-plagiarism](https://github.com/OSLL/code-plagiarism)): внедрение MongoDB-кеширования AST-метаданных | Python, MongoDB, Docker                                     | [Форк](https://github.com/moevm/mse1h2025-cache) · [Upstream](https://github.com/OSLL/code-plagiarism)                              |
-| **[Анализатор дипломов](https://github.com/moevm/nosql1h25-reports)**                | **Team Lead & Reviewer** (проект МОЭВМ): сервис анализа `.docx`-дипломов на графовой БД (парсинг, метрики, импорт/экспорт)                | Python, Neo4j, Docker                                       | [Код](https://github.com/moevm/nosql1h25-reports)                                                                                   |
+| **[Анализатор дипломов](https://github.com/moevm/nosql1h25-reports)**                | **Team Lead & Reviewer** (проект МОЭВМ): сервис анализа `.docx`-дипломов на графовой БД (парсинг, метрики, импорт/экспорт)                                           | Python, Neo4j, Docker                                       | [Код](https://github.com/moevm/nosql1h25-reports)                                                                                   |
 | **[Web & Node.js Projects](https://github.com/Space27/frontend-Node.js-experience)** | Fullstack-симулятор биржи акций, соцсеть с HTTPS-сервером и 2D Canvas-игры                                                                                           | NestJS, Express, React, Vue, Angular, Socket.IO, TypeScript | [Код](https://github.com/Space27/frontend-Node.js-experience) · [Live Demo](https://space27.github.io/frontend-Node.js-experience/) |
 
 *Сейчас в разработке:* командный киберполигон [API Security Lab](https://github.com/Valentin92257/api-security-lab) на
@@ -77,8 +78,4 @@
 
 ## Топ языков
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Space27&layout=compact&langs_count=6&hide=html,css,pug,less,scss&theme=dark_github&locale=ru&disable_animations=true"/>
-  <img alt="Наиболее используемые языки" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Space27&layout=compact&langs_count=6&hide=html,css,pug,less,scss&theme=light_github&locale=ru&disable_animations=true"/>
-</picture>
+![Топ Языков](./profile/top-langs.svg)
